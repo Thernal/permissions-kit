@@ -1,4 +1,4 @@
-# Synced from conventions-kit aad643d by scripts/sync-kits.py.
+# Synced from conventions-kit e9da805 by scripts/sync-kits.py.
 # Do not edit build-logic/ here: change conventions-kit and sync again.
 # The kit's build checks every file below (verifyBuildLogic).
 55ceb27437bfcb7b9dab5fc4822c07fb41772bfd91e35b403ca77ee34dce9c8d  convention/build.gradle.kts
@@ -6,7 +6,7 @@
 2384ce5574b07fc4106b52cb825621cdf561742b963c7eb97e8738d28286bc9d  convention/src/main/kotlin/io/thernal/permissionskit/buildlogic/BuildLogicManifest.kt
 0af4c5342d4ca113f1c3846ebebd6b846d95cda6bdacd102cec867fac5a2455f  convention/src/main/kotlin/io/thernal/permissionskit/buildlogic/ComposeConventionPlugin.kt
 e8ec9064adc1e2b4078a54dd3f01e2d24665a3d50e25321085f2aa7df17821da  convention/src/main/kotlin/io/thernal/permissionskit/buildlogic/InjectionConventionPlugin.kt
-e4d826250c5021b1c574bfdd4ee6acabd535362a9f654c4ec02b36714ad18dfb  convention/src/main/kotlin/io/thernal/permissionskit/buildlogic/KmpLibraryConventionPlugin.kt
+27557d8b5cc4d27c44f59d4af8b81cabe3b6abf91be6d9936e540ad427a09925  convention/src/main/kotlin/io/thernal/permissionskit/buildlogic/KmpLibraryConventionPlugin.kt
 d5b66d397b1d764e4d9186fb0485063b94a139ebc081a7f364186f47ba64b9e0  convention/src/main/kotlin/io/thernal/permissionskit/buildlogic/ProjectExtensions.kt
 4780b5445bb721ab9328378b3e8a0ebf48c9a71cef8dccd4ebdc0c5f3dad0766  convention/src/main/kotlin/io/thernal/permissionskit/buildlogic/QualityConventionPlugin.kt
 3f9e73a3c9390461c9e59b11325e1cbd17ace28e46b53fc30e69eaa68fd79e75  convention/src/main/kotlin/io/thernal/permissionskit/buildlogic/VerifyBuildLogicTask.kt
