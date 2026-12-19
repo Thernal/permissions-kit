@@ -86,6 +86,7 @@ metro = { id = "dev.zacsweers.metro", version.ref = "metro" }
 
 # Conventions (build-logic)
 permissionskit-kmp-library = { id = "io.thernal.permissionskit.kmp.library" }
+permissionskit-kmp-desktop = { id = "io.thernal.permissionskit.kmp.desktop" }
 permissionskit-compose = { id = "io.thernal.permissionskit.compose" }
 permissionskit-injection = { id = "io.thernal.permissionskit.injection" }
 permissionskit-android-application = { id = "io.thernal.permissionskit.android.application" }

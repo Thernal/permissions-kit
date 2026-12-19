@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.permissionskit.compose)
+    alias(libs.plugins.permissionskit.kmp.desktop)
     alias(libs.plugins.permissionskit.injection)
 }
 
