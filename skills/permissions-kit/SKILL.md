@@ -33,6 +33,8 @@ edits.
   Statuses are re-read on every resume.
 - `wiring` installs the real provider through the app graph's `Set<ProvidedValue<*>>`; without it
   everything is `Granted` (previews).
+- Desktop (`jvm`): no runtime permissions, so every status is `Granted` and `request()` shows nothing; the
+  system asks on its own the first time a guarded device is used.
 
 ## 3. Tasks
 

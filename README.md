@@ -3,6 +3,8 @@
 Runtime permissions for a Compose Multiplatform app (android, iosArm64, iosSimulatorArm64): one composable
 call reads a permission's status, asks for it, and sends the user to settings once it is refused — on
 Android through the activity-result launcher, on iOS through AVFoundation, Photos, UserNotifications and Core Location.
+It builds for the desktop (a JVM target) too, where an app asks for no runtime permissions: every status there is
+`Granted`, and macOS itself asks the first time the app uses the microphone or the camera.
 
 ```kotlin
 @Composable
