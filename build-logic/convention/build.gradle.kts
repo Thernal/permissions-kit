@@ -27,6 +27,10 @@ gradlePlugin {
             id = "io.thernal.permissionskit.kmp.library"
             implementationClass = "io.thernal.permissionskit.buildlogic.KmpLibraryConventionPlugin"
         }
+        register("kmpDesktop") {
+            id = "io.thernal.permissionskit.kmp.desktop"
+            implementationClass = "io.thernal.permissionskit.buildlogic.KmpDesktopConventionPlugin"
+        }
         register("compose") {
             id = "io.thernal.permissionskit.compose"
             implementationClass = "io.thernal.permissionskit.buildlogic.ComposeConventionPlugin"
